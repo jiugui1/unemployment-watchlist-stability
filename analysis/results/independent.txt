@@ -1,0 +1,30 @@
+Independent numerical audit of the frozen files
+The program reads no external services and imports no original analysis scripts.
+Map verified against polygon vertices, GAL, DBF divisions and graph.csv. 48 states, 107 undirected edges, point contacts AZ-CO, NM-UT.
+Validated all 12,740 specified mathematical perturbations. The fitted contrasts have no causal interpretation.
+NSA, h=1. Verified all 7 forecasts and residualized signal for 11,520 state-months. Maximum absolute discrepancy 5.09e-13. First training targets 1977-05 to 2004-12 (15,936 rows). Last cutoff 2023-12.
+NSA, h=3. Verified all 7 forecasts and residualized signal for 11,520 state-months. Maximum absolute discrepancy 4.92e-12. First training targets 1977-07 to 2004-10 (15,744 rows). Last cutoff 2023-10.
+SA, h=1. Verified all 9 forecasts and residualized signal for 11,520 state-months. Maximum absolute discrepancy 4.98e-12. First training targets 1976-05 to 2004-12 (16,512 rows). Last cutoff 2023-12.
+  4,000 paired resamples of 20 circular 12-month blocks, G minus D RMSE 0.000612202, percentile interval [-0.000497572, 0.001180268].
+  4,000 paired resamples of 20 circular 12-month blocks, G minus D MAE -0.000017857, percentile interval [-0.000111634, 0.000115076].
+  Largest z-squared share 51.877% in 2020-05. Checked pooled, year, period, state, deletion, leverage, and alternative-weight summaries.
+  h=1, D+beta*z. Calibration to 2019-12 (180 months), 0.1% MSE band [-0.07037032, 0.10474042]. Changed 52/60 months, 1.916667 slots per month. Boundary ties L/H 1/2. Median critical budget 0.003852%. Holdout MSE difference H vs L 0.4732%. Mean absolute difference in realized list averages 0.037667 pp.
+  h=1, B+beta*z. Calibration to 2019-12 (180 months), 0.1% MSE band [-0.05923815, 0.10590088]. Changed 41/60 months, 1.016667 slots per month. Boundary ties L/H 0/1. Median critical budget 0.027720%. Holdout MSE difference H vs L 0.0686%. Mean absolute difference in realized list averages 0.089167 pp.
+  h=1, free. 470/499 maps with lower RMSE and 56/499 with lower MAE than the observed map.
+  h=1, within. 439/499 maps with lower RMSE and 78/499 with lower MAE than the observed map.
+  D+beta*z. 387/499 unrestricted and 411/499 within-division relabelings match or exceed 52 switching months.
+  B+beta*z. 139/499 unrestricted and 288/499 within-division relabelings match or exceed 41 switching months.
+SA, h=3. Verified all 9 forecasts and residualized signal for 11,520 state-months. Maximum absolute discrepancy 5.19e-12. First training targets 1976-07 to 2004-10 (16,320 rows). Last cutoff 2023-10.
+  4,000 paired resamples of 20 circular 12-month blocks, G minus D RMSE 0.003855527, percentile interval [-0.000882247, 0.006983302].
+  4,000 paired resamples of 20 circular 12-month blocks, G minus D MAE 0.000193200, percentile interval [-0.000323120, 0.001074779].
+  Largest z-squared share 51.757% in 2020-07. Checked pooled, year, period, state, deletion, leverage, and alternative-weight summaries.
+  h=3, D+beta*z. Calibration to 2019-10 (178 months), 0.1% MSE band [-0.41197335, 0.03407051]. Changed 55/60 months, 2.266667 slots per month. Boundary ties L/H 1/0. Median critical budget 0.001707%. Holdout MSE difference H vs L 0.7478%. Mean absolute difference in realized list averages 0.104000 pp.
+  h=3, B+beta*z. Calibration to 2019-10 (178 months), 0.1% MSE band [-0.04256926, 0.33605135]. Changed 37/60 months, 1.000000 slots per month. Boundary ties L/H 0/1. Median critical budget 0.060083%. Holdout MSE difference H vs L 0.1934%. Mean absolute difference in realized list averages 0.112333 pp.
+  h=3, free. 478/499 maps with lower RMSE and 409/499 with lower MAE than the observed map.
+  h=3, within. 454/499 maps with lower RMSE and 348/499 with lower MAE than the observed map.
+Interpretation limits
+1. No training target is later than the earliest origin in its test year. That month is assumed observed. Revised histories allow a retrospective backtest only. Publication delays, seasonal adjustment revisions and vintage availability remain untested.
+2. Baselines and the projection of the neighbor signal are re-estimated annually. Only the two calibrated slopes are held fixed over 2020-2024. The 0.1% tolerance constrains calibration MSE relative to its minimum, without guaranteeing a loss bound over the subsequent 60 months.
+3. Full-sample loss profiles are descriptive. The 6-, 12- and 24-month circular bootstrap intervals condition on the forecast paths and do not account for model, horizon, tolerance, cutoff or list-size selection. A 12-month run can straddle years.
+4. Thresholds describe continuous affine-score crossings. Endpoint ties use nine decimal places and fractional allocation. A switched list does not imply outcome improvement or identify an effect of geographic proximity.
+PASS. All assertions above completed.

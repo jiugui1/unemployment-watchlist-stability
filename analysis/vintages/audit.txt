@@ -1,0 +1,4 @@
+Original hashes, page headings and source rows verified.
+FRED-SD cross-check 194 distinct final complete rows, 9312 matched rates.
+PASS. 12672 state-months across 264 target months, 263 BLS bulletins.
+{'p': 11472, 'current_column': 1152, 'no_p_release_first_public_final': 48}

@@ -1,0 +1,8 @@
+net2015.zip nodes 3220 county pairs 137806 retained pairs 133845
+Total workers 144550912 excluded 2975718 retained 141575194 within-state 136909089 interstate 4666105
+Nonzero directed interstate pairs 2095
+Output flows.csv 8e7a79a72fdc8b4cef4aa86d0a6d441e5a9ae2c6e9e13a0b51dd929a0fac0c2f
+net2010.zip nodes 3224 county pairs 132019 retained pairs 127943
+Total workers 140244578 excluded 2942211 retained 137302367 within-state 132777780 interstate 4524587
+Nonzero directed interstate pairs 2060
+Output flows0610.csv 15e09b990d50515ae62ab2fcbb3b58041ffb465194f04156357c9343d1e12ed9

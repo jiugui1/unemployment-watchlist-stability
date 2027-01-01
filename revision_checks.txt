@@ -1,0 +1,106 @@
+Independent checks on revised analyses
+
+PASS. 12672 state-months across 264 target months, 263 BLS bulletins.
+{'p': 11472, 'current_column': 1152, 'no_p_release_first_public_final': 48}
+
+ACS period ending 2015. Matched all residence and workplace cells. Interstate total 4,666,105.
+ACS period ending 2010. Matched all residence and workplace cells. Interstate total 4,524,587.
+matched h=1. Verified ordering of 9,744 state targets. Last calibration release 2020-01-24.
+matched h=3. Verified ordering of 9,792 state targets. Last calibration release 2019-11-19.
+print h=1. Verified ordering of 9,744 state targets. Last calibration release 2020-01-24.
+print h=3. Verified ordering of 9,792 state targets. Last calibration release 2019-11-19.
+Checked archived release labels and file correspondence. No independent text extraction from release pages.
+main h=1. Matched 11,520 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 8.17e-14.
+main h=3. Matched 11,520 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 5.26e-13.
+rounded h=1. Matched 11,520 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 7.42e-12.
+rounded h=3. Matched 11,520 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 1.76e-11.
+print h=1. Matched 9,744 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 1.54e-12.
+print h=3. Matched 9,792 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 1.79e-12.
+matched h=1. Matched 9,744 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 8.33e-12.
+matched h=3. Matched 9,792 targets, the linear baseline and residual signals ['commute', 'reverse', 'early', 'border']. Maximum absolute error 7.55e-12.
+main         h=1 B border        60 checks. Max error 8.61e-15 in percent units.
+main         h=1 B commute       60 checks. Max error 2.66e-15 in percent units.
+main         h=1 B early         60 checks. Max error 4.88e-15 in percent units.
+main         h=1 B joint         60 checks. Max error 4.11e-15 in percent units.
+main         h=1 B reverse       60 checks. Max error 1.17e-14 in percent units.
+main         h=1 D border        60 checks. Max error 5.11e-15 in percent units.
+main         h=1 D commute       60 checks. Max error 2.5e-15 in percent units.
+main         h=1 D early         60 checks. Max error 1.83e-15 in percent units.
+main         h=1 D joint         60 checks. Max error 2e-15 in percent units.
+main         h=1 D reverse       60 checks. Max error 4.58e-15 in percent units.
+main         h=3 B border        60 checks. Max error 2.96e-14 in percent units.
+main         h=3 B commute       60 checks. Max error 8.44e-15 in percent units.
+main         h=3 B early         60 checks. Max error 1.36e-14 in percent units.
+main         h=3 B joint         60 checks. Max error 2.4e-14 in percent units.
+main         h=3 B reverse       60 checks. Max error 7.99e-15 in percent units.
+main         h=3 D border        60 checks. Max error 2.71e-15 in percent units.
+main         h=3 D commute       60 checks. Max error 2.72e-15 in percent units.
+main         h=3 D early         60 checks. Max error 1.27e-15 in percent units.
+main         h=3 D joint         60 checks. Max error 1.97e-15 in percent units.
+main         h=3 D reverse       60 checks. Max error 1.12e-14 in percent units.
+matched      h=1 B border        60 checks. Max error 3.11e-15 in percent units.
+matched      h=1 B commute       60 checks. Max error 1.78e-15 in percent units.
+matched      h=1 B joint         60 checks. Max error 5.66e-15 in percent units.
+matched      h=1 D border        60 checks. Max error 4.33e-15 in percent units.
+matched      h=1 D commute       60 checks. Max error 2.13e-14 in percent units.
+matched      h=1 D joint         60 checks. Max error 4.88e-15 in percent units.
+matched      h=3 B border        60 checks. Max error 4.8e-14 in percent units.
+matched      h=3 B commute       60 checks. Max error 1.85e-13 in percent units.
+matched      h=3 B joint         60 checks. Max error 6.75e-14 in percent units.
+matched      h=3 D border        60 checks. Max error 3.11e-15 in percent units.
+matched      h=3 D commute       60 checks. Max error 2.11e-15 in percent units.
+matched      h=3 D joint         60 checks. Max error 1.54e-14 in percent units.
+print        h=1 B border        60 checks. Max error 2.5e-16 in percent units.
+print        h=1 B commute       60 checks. Max error 4.79e-16 in percent units.
+print        h=1 B joint         60 checks. Max error 4.02e-16 in percent units.
+print        h=1 D border        60 checks. Max error 1.11e-15 in percent units.
+print        h=1 D commute       60 checks. Max error 3.33e-16 in percent units.
+print        h=1 D joint         60 checks. Max error 3.05e-16 in percent units.
+print        h=3 B border        60 checks. Max error 1.42e-14 in percent units.
+print        h=3 B commute       60 checks. Max error 4.44e-15 in percent units.
+print        h=3 B joint         60 checks. Max error 3.22e-15 in percent units.
+print        h=3 D border        60 checks. Max error 1.55e-15 in percent units.
+print        h=3 D commute       60 checks. Max error 1.17e-15 in percent units.
+print        h=3 D joint         60 checks. Max error 3.75e-16 in percent units.
+rounded      h=1 B border        60 checks. Max error 5.33e-15 in percent units.
+rounded      h=1 B commute       60 checks. Max error 3.11e-15 in percent units.
+rounded      h=1 B joint         60 checks. Max error 8.88e-16 in percent units.
+rounded      h=1 D border        60 checks. Max error 1.83e-15 in percent units.
+rounded      h=1 D commute       60 checks. Max error 2.05e-15 in percent units.
+rounded      h=1 D joint         60 checks. Max error 2.22e-15 in percent units.
+rounded      h=3 B border        60 checks. Max error 9.23e-14 in percent units.
+rounded      h=3 B commute       60 checks. Max error 1.78e-14 in percent units.
+rounded      h=3 B joint         60 checks. Max error 1.63e-14 in percent units.
+rounded      h=3 D border        60 checks. Max error 2.35e-15 in percent units.
+rounded      h=3 D commute       60 checks. Max error 1.86e-15 in percent units.
+rounded      h=3 D joint         60 checks. Max error 5.97e-16 in percent units.
+Reconstructed 1,200 central-list differences from the overlap in allocated shares.
+Cross-checked 16 matched-vintage forecast comparisons.
+PASS. Verified 3,360 conditional threshold calculations at five places.
+Checked loss minima, crossing witnesses, the 0.1% flags, forecast errors, one-network endpoint outcomes,
+and challengers against the next available place when the central list has strict membership.
+The threshold checks condition on the saved baseline scores, including boosted scores.
+Network validation uses the source and target conventions stated by the data provider.
+These checks establish numerical agreement, without establishing real-time validity or a causal relationship.
+
+h=1. Both training histories were refit for 2020 to 2024. Same-source forecasts and exposures agree.
+h=3. Both training histories were refit for 2020 to 2024. Same-source forecasts and exposures agree.
+4,080 monthly list differences checked by common membership, including the crossed rule and input cases.
+h=1 B. 12-month contrast 2.333333 slots. Middle 95% [1.908333, 2.716667].
+h=1 D. 12-month contrast 2.925000 slots. Middle 95% [2.683333, 3.166667].
+h=3 B. 12-month contrast 2.333333 slots. Middle 95% [1.883333, 2.750000].
+h=3 D. 12-month contrast 2.225000 slots. Middle 95% [1.833333, 2.508542].
+All 12 contrasts and 4,000-draw intervals checked. Maximum error 1.33e-15 slots.
+PASS. Agreement is conditional on frozen data, the fitted specification and the common boosted-tree library.
+The two crossed cases are retrospective diagnostics. Block intervals do not incorporate refitting or model selection.
+
+h 1 original rmse [0.71467938 0.71474468] delta 6.530078209798784e-05 mae [0.12338051 0.12312531] delta -0.00025519274743852904
+b 0.023331367647906078 q 0.08256951675437027 changed 41 1.0166666666666666 mean abs gap 0.08916666666666666 large 5
+h 1 decimal rmse [0.71392405 0.71450859] delta 0.0005845400761086417 mae [0.1230889 0.1229575] delta -0.00013139804305699332
+b 0.026902122234890212 q 0.08239570726075489 changed 43 1.05 mean abs gap 0.08033333333333334 large 6
+h 3 original rmse [1.17308777 1.17396862] delta 0.0008808413253700298 mae [0.33460182 0.33476274] delta 0.00016091584348243426
+b 0.14674104657483786 q 0.1893103078975473 changed 37 1.0 mean abs gap 0.11233333333333334 large 10
+h 3 decimal rmse [1.17966434 1.17984026] delta 0.00017592075871464274 mae [0.33738529 0.33491457] delta -0.0024707216916228236
+b 0.15835279119276444 q 0.19163194361999586 changed 44 1.0833333333333333 mean abs gap 0.14016666666666666 large 10
+
+Verified 194 distinct latest rows and the four-month slices for both forecast horizons.

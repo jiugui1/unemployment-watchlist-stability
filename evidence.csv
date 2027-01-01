@@ -1,0 +1,33 @@
+Item,Subject,Files relative to analysis/,Recomputing scripts
+Figure 1,Timing and July 2020 example,"results/slots.csv, results/rank.csv","rank.py, plotsB.py"
+Figure 2,Geographical distribution of RMSE,"results/states.csv, us48.shp, us48.dbf","run.py, plotsA.py"
+Figure 3,Accuracy by period,results/errors.csv,"run.py, plotsA.py"
+Figure 4,Alternative maps,"results/placebos.csv, results/errors.csv","run.py, plotsA.py"
+Figure 5,Membership changes and critical tolerances,results/radii.csv,"rank.py, plotsB.py"
+Figure 6,Observed changes and realised gaps,"results/rank.csv, results/slots.csv","rank.py, plotsB.py"
+Figure 7,Concentration of influence,"results/influence1.csv, results/sensitivity1.csv","diagnose.py, plotsB.py"
+Table 1,Interpretive boundaries,"raw/, states48.gal",Design definitions
+Table 2,Model definitions,"results/SA1.csv, results/SA3.csv, results/fits.csv",run.py
+Table 3,Pooled errors,results/errors.csv,run.py
+Table 4,Paired block resampling,results/blocks.csv,run.py
+Table 5,Calibrate then carry forward,"results/rank.csv, results/transfer.csv, results/slots.csv","rank.py, transport.py"
+Table 6,Changes on relabelled maps,"results/null_lists.csv, results/commute_null.csv","spatial_null.py, commute_null.py"
+Table 7,Full-period loss sensitivity,"results/sensitivity1.csv, results/profile.csv, results/NSA1.csv","run.py, diagnose.py"
+Sections 3-4,Timing and graph,"raw/, states48.gal, results/graph.csv, results/fits.csv","run.py, check.py"
+Equation 6,"First crossing, states and slope","results/boundary.csv, results/radii.csv","boundary.py, rank.py"
+Section 5,Within-interval outcome range,"results/interior.csv, results/SA1.csv, results/SA3.csv, results/rank.csv",envelope.py
+Section 6.1,Training-window and exclusion checks,"results/refits1.csv, results/refits3.csv, results/influence3.csv",diagnose.py
+Numerical audit,Independent checks on main calculations,results/independent.txt,check.py
+Equation 8,Boundary in a joint ellipsoid,"results/new_panel.csv, results/new_threshold.csv","networks.py, verify_new.py"
+Figure 8,Maryland and Colorado witness in July 2020,"results/new_threshold.csv, results/new_panel.csv",plotsC.py
+Figure 9,Change one source then hold one component fixed,"results/contrast_blocks.csv, results/crossed.csv","crossed.py, plotsC.py"
+Table 8,Changes and median budget under two maps,"results/new_summary.csv, results/new_threshold.csv","networks.py, vintage_test.py"
+Table 9,Matched comparison and paired block intervals,"results/contrast_blocks.csv, results/crossed.csv","crossed.py, verify_contrast.py"
+Sections 3.1 and 4.5,Release dates and bulletin rates,"vintages/evidence.jsonl.gz, vintages/preliminary.csv, vintages/sources.csv, results/vintage_panel.csv","vintages/archive.py, vintage_test.py"
+Section 3.1,State level commuting inputs,"flows/flows.csv, flows/flows0610.csv, flows/flows1990.csv","flows/make_flows.py, flows/make1990.py"
+Section 6.2,Challenger versus a sixth slot at equal capacity,"results/new_decisions.csv, results/new_threshold.csv, results/new_summary.csv","networks.py, verify_new.py"
+Section 6.2,1990 geography,results/historical.csv,historical.py
+Section 6.3,Precision check,"results/base_panel.csv, results/new_summary.csv","decimal_check.py, networks.py"
+Section 6.3,Alternative data vintages,"results/new_decisions.csv, results/new_summary.csv, results/vintage_panel.csv, results/paired_vintage_errors.csv","vintage_test.py, crossed.py"
+Section 6.3,Refresh only recent input lags,"vintages/fredsd_lags.csv, vintages/fredsd_lags_sources.csv, results/snapshot.csv",snapshot.py
+Validation,Independent revision checks,"results/new_threshold.csv, results/crossed.csv, results/contrast_blocks.csv","verify_new.py, verify_contrast.py"
